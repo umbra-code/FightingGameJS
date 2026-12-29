@@ -1,7 +1,7 @@
 # Fighting Game JS
 
 ## Game link
-[link](https://lethalisumbra.github.io/FightingGameJS/)
+[link](https://umbra-code.github.io/FightingGameJS/)
 
 ## Instructions
 
